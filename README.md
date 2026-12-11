@@ -14,7 +14,6 @@
   <a href="https://mawena.cloud"><img src="https://img.shields.io/badge/Portfolio-mawena.cloud-1a7f37?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:gamligocharles@gmail.com"><img src="https://img.shields.io/badge/Email-gamligocharles%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/charles-gamligo-54a339187"><img src="https://img.shields.io/badge/LinkedIn-Charles_GAMLIGO-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://wa.me/22891611135"><img src="https://img.shields.io/badge/WhatsApp-Let's_talk-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
 </p>
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=mawena&label=Profile%20views&color=1a7f37&style=flat" alt="Profile views" /></p>
@@ -111,7 +110,6 @@ Laravel library for REST APIs: generic CRUD controller, filters, sorting and pag
 |---|---|---|
 | [**Jarvis**](https://github.com/mawena/Jarvis) | Local-first French voice assistant for Linux: Whisper speech recognition, speaker verification, Piper voice, local LLM (Qwen 3.5 through LM Studio) or Claude. Controls media, apps and the web, with Android "ears" on the LAN. | Rust (8 crates) · UniFFI |
 | [**Atelier**](https://github.com/mawena/Atelier) | One static binary that deploys open LLMs on your servers behind a key-secured, OpenAI-compatible API: Ollama or vLLM, LiteLLM, PostgreSQL, Caddy. | Rust · Docker |
-| [**Jideo**](https://github.com/mawena/Jideo) | Face swap for photos and videos, 100% local on CPU, with a web UI, visible watermark and "AI-generated" metadata. | FastAPI · InsightFace · Vue 3 |
 
 **Web & business**
 
