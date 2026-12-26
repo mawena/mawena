@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="290" viewBox="0 0 410 290" role="img" aria-labelledby="t d">
+<title id="t">Activity</title>
+<desc id="d">Jan 2026: 55; Feb 2026: 78; Mar 2026: 80; Apr 2026: 13; May 2026: 53; Jun 2026: 64; Jul 2026: 283; Aug 2026: 117; Sep 2026: 268; Oct 2026: 1647; Nov 2026: 4518; Dec 2026: 1596</desc>
+<style>
+text { font-family: -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; }
+.h { font-size: 15px; font-weight: 600; fill: #f0f6fc; }
+.s { font-size: 12px; fill: #9198a1; }
+.v { font-size: 24px; font-weight: 600; fill: #f0f6fc; }
+.l { font-size: 12px; fill: #9198a1; }
+.n { font-size: 12px; fill: #f0f6fc; }
+.a { font-size: 11px; fill: #9198a1; font-variant-numeric: tabular-nums; }
+</style>
+<rect x="0.5" y="0.5" width="409" height="289" rx="8" fill="#0d1117" stroke="#3d444d"/>
+<text class="h" x="20" y="32">Activity</text>
+<text class="s" x="20" y="51">Contributions per month, Jan 2026 – Dec 2026 (* month to date)</text>
+<line x1="52" y1="250.0" x2="394" y2="250.0" stroke="#3d444d" stroke-width="1"/>
+<text class="a" x="44" y="254.0" text-anchor="end">0</text>
+<line x1="52" y1="194.0" x2="394" y2="194.0" stroke="#3d444d" stroke-width="1"/>
+<text class="a" x="44" y="198.0" text-anchor="end">2,000</text>
+<line x1="52" y1="138.0" x2="394" y2="138.0" stroke="#3d444d" stroke-width="1"/>
+<text class="a" x="44" y="142.0" text-anchor="end">4,000</text>
+<line x1="52" y1="82.0" x2="394" y2="82.0" stroke="#3d444d" stroke-width="1"/>
+<text class="a" x="44" y="86.0" text-anchor="end">6,000</text>
+<path d="M57.2,250 v-0.0 a1.54,1.54 0 0 1 1.54,-1.54 h14.9 a1.54,1.54 0 0 1 1.54,1.54 v0.0 z" fill="#2ea043"><title>Jan 2026: 55</title></path>
+<text class="a" x="66.2" y="268" text-anchor="middle">Jan</text>
+<path d="M85.8,250 v-0.0 a2.184,2.184 0 0 1 2.184,-2.184 h13.6 a2.184,2.184 0 0 1 2.184,2.184 v0.0 z" fill="#2ea043"><title>Feb 2026: 78</title></path>
+<text class="a" x="94.8" y="268" text-anchor="middle">Feb</text>
+<path d="M114.2,250 v-0.0 a2.24,2.24 0 0 1 2.24,-2.24 h13.5 a2.24,2.24 0 0 1 2.24,2.24 v0.0 z" fill="#2ea043"><title>Mar 2026: 80</title></path>
+<text class="a" x="123.2" y="268" text-anchor="middle">Mar</text>
+<path d="M142.8,250 v-0.0 a0.364,0.364 0 0 1 0.364,-0.364 h17.3 a0.364,0.364 0 0 1 0.364,0.364 v0.0 z" fill="#2ea043"><title>Apr 2026: 13</title></path>
+<text class="a" x="151.8" y="268" text-anchor="middle">Apr</text>
+<path d="M171.2,250 v-0.0 a1.484,1.484 0 0 1 1.484,-1.484 h15.0 a1.484,1.484 0 0 1 1.484,1.484 v0.0 z" fill="#2ea043"><title>May 2026: 53</title></path>
+<text class="a" x="180.2" y="268" text-anchor="middle">May</text>
+<path d="M199.8,250 v-0.0 a1.792,1.792 0 0 1 1.792,-1.792 h14.4 a1.792,1.792 0 0 1 1.792,1.792 v0.0 z" fill="#2ea043"><title>Jun 2026: 64</title></path>
+<text class="a" x="208.8" y="268" text-anchor="middle">Jun</text>
+<path d="M228.2,250 v-3.9 a4.0,4.0 0 0 1 4.0,-4.0 h10.0 a4.0,4.0 0 0 1 4.0,4.0 v3.9 z" fill="#2ea043"><title>Jul 2026: 283</title></path>
+<text class="a" x="237.2" y="268" text-anchor="middle">Jul</text>
+<path d="M256.8,250 v-0.0 a3.276,3.276 0 0 1 3.276,-3.276 h11.4 a3.276,3.276 0 0 1 3.276,3.276 v0.0 z" fill="#2ea043"><title>Aug 2026: 117</title></path>
+<text class="a" x="265.8" y="268" text-anchor="middle">Aug</text>
+<path d="M285.2,250 v-3.5 a4.0,4.0 0 0 1 4.0,-4.0 h10.0 a4.0,4.0 0 0 1 4.0,4.0 v3.5 z" fill="#2ea043"><title>Sep 2026: 268</title></path>
+<text class="a" x="294.2" y="268" text-anchor="middle">Sep</text>
+<path d="M313.8,250 v-42.1 a4.0,4.0 0 0 1 4.0,-4.0 h10.0 a4.0,4.0 0 0 1 4.0,4.0 v42.1 z" fill="#2ea043"><title>Oct 2026: 1647</title></path>
+<text class="a" x="322.8" y="268" text-anchor="middle">Oct</text>
+<path d="M342.2,250 v-122.5 a4.0,4.0 0 0 1 4.0,-4.0 h10.0 a4.0,4.0 0 0 1 4.0,4.0 v122.5 z" fill="#2ea043"><title>Nov 2026: 4518</title></path>
+<text class="a" x="351.2" y="117.5" text-anchor="middle">4,518</text>
+<text class="a" x="351.2" y="268" text-anchor="middle">Nov</text>
+<path d="M370.8,250 v-40.7 a4.0,4.0 0 0 1 4.0,-4.0 h10.0 a4.0,4.0 0 0 1 4.0,4.0 v40.7 z" fill="#2ea043"><title>Dec 2026: 1596</title></path>
+<text class="a" x="379.8" y="199.3" text-anchor="middle">1,596</text>
+<text class="a" x="379.8" y="268" text-anchor="middle">Dec*</text>
+</svg>
